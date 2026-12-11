@@ -7,7 +7,7 @@ while True:
     print("19-10")
     print("")
     print("2. Restar")
-    print("3. Multilicar")
+    print("3. Multiplicar")
     print("4.Division")
     print("5.Salir")
     print("-------------------------------")
@@ -19,3 +19,6 @@ while True:
         num1 = input(num1)
         num2 = input("Ingresa tu segundo numero: ")
         num2 = input(num2)
+        print("el resultado de la suma es:num1+num2")
+
+    elif opcion
